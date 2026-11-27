@@ -46,8 +46,9 @@ def main(src_path, img_path, out_dir):
     rot = math.radians(src["plan"].get("rotation_deg", 0))
     per_px = perimeter(poly_px)
     sc = src["scale"]
-    circ_m = sc["circumference_m"]
-    s = circ_m / per_px
+    circ_m = sc.get("circumference_m")
+    # без окружности из текста — допущенный масштаб (помечен в исходнике как assumed)
+    s = circ_m / per_px if circ_m else sc["assumed_m_per_px"]
     sc["m_per_px"] = round(s, 4)
     sc["wall_perimeter_px"] = round(per_px, 1)
 
