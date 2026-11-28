@@ -1,0 +1,1155 @@
+{
+ "city": "huating",
+ "zh": "華亭 (松江府城)",
+ "plan": {
+  "id": "huating-1791",
+  "title": "華亭附郭城池圖",
+  "edition": "《乾隆華亭縣志》 (乾隆五十六年 1791), Национальная библиотека Китая",
+  "year": 1791,
+  "url": "https://commons.wikimedia.org/w/index.php?title=File:NLC403-312001071987-77952_%E8%8F%AF%E4%BA%AD%E7%B8%A3%E8%AA%8C_%E6%B8%85%E4%B9%BE%E9%9A%8656%E5%B9%B4%281791%29_%E5%8D%B7%E4%B8%80.pdf&page=30",
+  "pages": [
+   31,
+   30
+  ],
+  "stitch": "кадры page31-3840px и page30-3840px; левая половина листа — скан 31 [2008, 217, 3623, 2885], правая — скан 30 [223, 217, 1630, 2885]; встык 3022 × 2668",
+  "image_px": [
+   3022,
+   2668
+  ],
+  "up_on_sheet": "north",
+  "rotation_deg": 0,
+  "orientation_basis": "通波門 (по тексту северные) вверху, 集仙門 (южные) внизу",
+  "other_sheets": [
+   {
+    "title": "縣署圖",
+    "pages": [
+     31
+    ],
+    "what": "управа Хуатина, левая страница скана 31"
+   },
+   {
+    "title": "府署圖, 學宮圖 и др.",
+    "pages": [
+     32,
+     33,
+     34
+    ],
+    "what": "не разбирал"
+   }
+  ]
+ },
+ "text_sources": [
+  {
+   "what": "城池",
+   "edition": "《乾隆華亭縣志》 卷二 建置",
+   "url": "https://commons.wikimedia.org/w/index.php?title=File:NLC403-312001071987-149253_%E8%8F%AF%E4%BA%AD%E7%B8%A3%E8%AA%8C_%E6%B8%85%E4%B9%BE%E9%9A%8656%E5%B9%B4%281791%29_%E5%8D%B7%E4%BA%8C.pdf&page=1",
+   "page": 1,
+   "quote": "城池 縣附府城城周九里一百七十三步高二丈二尺雉堞一千二百有□ 陸門四東曰披雲西曰谷陽南曰集仙北曰通波水門各附其旁門各有樓外月城濠廣十丈深七尺周一千八百十三丈二尺 國朝順治十三年析城西北隅(嵌石界)迤南而東計雉堞五百一十有七谷陽集仙二門城樓水門月城各二自採花涇橋西折而南又東至於咸通橋計濠一千一百七十丈屬婁縣餘華亭",
+   "reads_as": "уезд при городе префектуры; окружность 9 ли 173 бу, высота 2 丈 2 尺; ворот четыре: В 披雲, З 谷陽, Ю 集仙, С 通波; у каждых водяные ворота рядом, башни, снаружи 月城; ров шириной 10 丈, глубиной 7 尺, окружностью 1813 丈 2 尺. В 1656 (順治十三年) от северо-западного угла (граница отмечена камнем) на юг и восток — 517 зубцов, ворота 谷陽 и 集仙 с башнями, водяными воротами и 月城, ров на 1170 丈 — отданы уезду 婁縣, остальное Хуатину"
+  }
+ ],
+ "scale": {
+  "circumference_text": "城周九里一百七十三步",
+  "circumference_li": 9.48,
+  "circumference_bu": 3413,
+  "li_m": 576,
+  "circumference_m": 5460.8,
+  "fit": "единый масштаб по периметру эллипса стены (по линии зубцов)",
+  "checks": []
+ },
+ "wall": {
+  "px_polygon": [
+   [
+    2720,
+    1290
+   ],
+   [
+    2710,
+    1441
+   ],
+   [
+    2682,
+    1590
+   ],
+   [
+    2635,
+    1734
+   ],
+   [
+    2570,
+    1870
+   ],
+   [
+    2489,
+    1996
+   ],
+   [
+    2392,
+    2110
+   ],
+   [
+    2282,
+    2210
+   ],
+   [
+    2160,
+    2295
+   ],
+   [
+    2029,
+    2362
+   ],
+   [
+    1890,
+    2410
+   ],
+   [
+    1746,
+    2440
+   ],
+   [
+    1600,
+    2450
+   ],
+   [
+    1454,
+    2440
+   ],
+   [
+    1310,
+    2410
+   ],
+   [
+    1171,
+    2362
+   ],
+   [
+    1040,
+    2295
+   ],
+   [
+    918,
+    2210
+   ],
+   [
+    808,
+    2110
+   ],
+   [
+    711,
+    1996
+   ],
+   [
+    630,
+    1870
+   ],
+   [
+    565,
+    1734
+   ],
+   [
+    518,
+    1590
+   ],
+   [
+    490,
+    1441
+   ],
+   [
+    480,
+    1290
+   ],
+   [
+    490,
+    1139
+   ],
+   [
+    518,
+    990
+   ],
+   [
+    565,
+    846
+   ],
+   [
+    630,
+    710
+   ],
+   [
+    711,
+    584
+   ],
+   [
+    808,
+    470
+   ],
+   [
+    918,
+    370
+   ],
+   [
+    1040,
+    285
+   ],
+   [
+    1171,
+    218
+   ],
+   [
+    1310,
+    170
+   ],
+   [
+    1454,
+    140
+   ],
+   [
+    1600,
+    130
+   ],
+   [
+    1746,
+    140
+   ],
+   [
+    1890,
+    170
+   ],
+   [
+    2029,
+    218
+   ],
+   [
+    2160,
+    285
+   ],
+   [
+    2282,
+    370
+   ],
+   [
+    2392,
+    470
+   ],
+   [
+    2489,
+    584
+   ],
+   [
+    2570,
+    710
+   ],
+   [
+    2635,
+    846
+   ],
+   [
+    2682,
+    990
+   ],
+   [
+    2710,
+    1139
+   ]
+  ],
+  "confidence": "approx",
+  "height_m": 7.04,
+  "height_text": "高二丈二尺",
+  "notes": "на листе стена — почти круг, внутри полосы рва; эллипс снят по линии зубцов"
+ },
+ "moat": {
+  "width_m": 32,
+  "depth_m": 2.24,
+  "perimeter_m": 5802,
+  "text": "濠廣十丈深七尺周一千八百十三丈二尺",
+  "follows_wall": true,
+  "confidence": "measured"
+ },
+ "gates": [
+  {
+   "id": "north",
+   "zh": "通波門",
+   "ru": "Северные «Сквозная волна»",
+   "px": [
+    1180,
+    130
+   ],
+   "out_sheet": [
+    0,
+    1
+   ],
+   "wengcheng": true,
+   "water_gate": true,
+   "water_gate_confidence": "measured",
+   "bridge": true,
+   "confidence": "approx",
+   "note": "на листе подписан; снаружи канал 通波塘"
+  },
+  {
+   "id": "west",
+   "zh": "谷陽門",
+   "ru": "Западные",
+   "px": [
+    480,
+    1250
+   ],
+   "out_sheet": [
+    -1,
+    0
+   ],
+   "wengcheng": true,
+   "water_gate": true,
+   "water_gate_confidence": "measured",
+   "bridge": true,
+   "confidence": "approx",
+   "years": "с 1656 — за уездом 婁縣",
+   "note": "на листе ворота на левой дуге с 水關 ниже; подпись не читается"
+  },
+  {
+   "id": "south",
+   "zh": "集仙門",
+   "ru": "Южные «Собрание бессмертных»",
+   "px": [
+    2120,
+    2430
+   ],
+   "out_sheet": [
+    0,
+    -1
+   ],
+   "wengcheng": true,
+   "water_gate": true,
+   "water_gate_confidence": "measured",
+   "bridge": true,
+   "confidence": "approx",
+   "years": "с 1656 — за уездом 婁縣",
+   "note": "стоят не посередине южной дуги, а к востоку"
+  },
+  {
+   "id": "east",
+   "zh": "披雲門",
+   "ru": "Восточные «Раздвигающие облака»",
+   "px": [
+    2720,
+    1330
+   ],
+   "out_sheet": [
+    1,
+    0
+   ],
+   "wengcheng": true,
+   "water_gate": true,
+   "water_gate_confidence": "measured",
+   "bridge": true,
+   "confidence": "topology",
+   "note": "подпись на листе не прочитана; рядом надпись □關"
+  }
+ ],
+ "water_gates": [
+  {
+   "id": "wg_north",
+   "zh": "水關",
+   "zh_on_sheet": "水關",
+   "px": [
+    1100,
+    320
+   ],
+   "waterway": "W02",
+   "confidence": "approx"
+  },
+  {
+   "id": "wg_west",
+   "zh": "水關",
+   "zh_on_sheet": "水關",
+   "px": [
+    330,
+    1380
+   ],
+   "waterway": "W01",
+   "confidence": "approx"
+  },
+  {
+   "id": "wg_east",
+   "zh": "□關",
+   "px": [
+    2790,
+    1380
+   ],
+   "waterway": "W01",
+   "confidence": "topology"
+  },
+  {
+   "id": "wg_south",
+   "zh": null,
+   "px": [
+    2000,
+    2440
+   ],
+   "waterway": "W03",
+   "confidence": "measured",
+   "note": "по тексту есть; место у 集仙門 по листу примерно"
+  }
+ ],
+ "waterways": [
+  {
+   "id": "W01",
+   "zh": "市河 (assumed)",
+   "kind": "main",
+   "px": [
+    [
+     480,
+     1350
+    ],
+    [
+     900,
+     1330
+    ],
+    [
+     1240,
+     1350
+    ],
+    [
+     1830,
+     1340
+    ],
+    [
+     2300,
+     1330
+    ],
+    [
+     2720,
+     1360
+    ]
+   ],
+   "confidence": "approx",
+   "note": "сквозной канал З–В через город, на нём 普照, 望雲 и др."
+  },
+  {
+   "id": "W02",
+   "zh": null,
+   "kind": "main",
+   "px": [
+    [
+     1100,
+     320
+    ],
+    [
+     1100,
+     800
+    ],
+    [
+     1100,
+     960
+    ],
+    [
+     1100,
+     1340
+    ]
+   ],
+   "confidence": "approx",
+   "note": "от северных водяных ворот на юг к W01"
+  },
+  {
+   "id": "W03",
+   "zh": null,
+   "kind": "main",
+   "px": [
+    [
+     1830,
+     1340
+    ],
+    [
+     1880,
+     1720
+    ],
+    [
+     1880,
+     2050
+    ],
+    [
+     1900,
+     2380
+    ]
+   ],
+   "confidence": "approx",
+   "note": "от W01 на юг к 集仙門"
+  },
+  {
+   "id": "W04",
+   "zh": null,
+   "kind": "branch",
+   "px": [
+    [
+     700,
+     840
+    ],
+    [
+     930,
+     840
+    ],
+    [
+     1100,
+     850
+    ]
+   ],
+   "confidence": "approx",
+   "note": "мосты 瑞鹿, 清風"
+  },
+  {
+   "id": "W05",
+   "zh": null,
+   "kind": "branch",
+   "px": [
+    [
+     1100,
+     960
+    ],
+    [
+     1490,
+     960
+    ],
+    [
+     1690,
+     950
+    ],
+    [
+     1960,
+     960
+    ],
+    [
+     2200,
+     950
+    ]
+   ],
+   "confidence": "approx",
+   "note": "мосты 永樂, 福安, 壽安"
+  },
+  {
+   "id": "W06",
+   "zh": null,
+   "kind": "branch",
+   "px": [
+    [
+     1250,
+     1350
+    ],
+    [
+     1250,
+     1530
+    ],
+    [
+     1260,
+     1650
+    ],
+    [
+     1260,
+     1790
+    ],
+    [
+     1250,
+     1950
+    ],
+    [
+     1250,
+     2100
+    ]
+   ],
+   "confidence": "topology",
+   "note": "мосты 開橋?, 錢家, 七星, 恩樂"
+  },
+  {
+   "id": "W07",
+   "zh": null,
+   "kind": "branch",
+   "px": [
+    [
+     1880,
+     1720
+    ],
+    [
+     2240,
+     1700
+    ],
+    [
+     2450,
+     1680
+    ],
+    [
+     2700,
+     1500
+    ]
+   ],
+   "confidence": "approx",
+   "note": "мосты 望仙, 永福, 長生"
+  },
+  {
+   "id": "W08",
+   "zh": "西湖",
+   "kind": "pond",
+   "px": [
+    [
+     700,
+     2000
+    ],
+    [
+     800,
+     2020
+    ],
+    [
+     830,
+     2150
+    ],
+    [
+     760,
+     2150
+    ],
+    [
+     700,
+     2060
+    ]
+   ],
+   "confidence": "approx"
+  },
+  {
+   "id": "W09",
+   "zh": "放生池",
+   "kind": "pond",
+   "px": [
+    [
+     1950,
+     620
+    ],
+    [
+     2200,
+     560
+    ],
+    [
+     2350,
+     640
+    ],
+    [
+     2200,
+     700
+    ],
+    [
+     2000,
+     690
+    ]
+   ],
+   "confidence": "approx",
+   "note": "у 馬營"
+  }
+ ],
+ "streets": [],
+ "bridges": [
+  {
+   "id": "B01",
+   "zh": "瑞鹿橋",
+   "px": [
+    790,
+    840
+   ],
+   "over": "W04",
+   "kind": "unknown",
+   "confidence": "approx"
+  },
+  {
+   "id": "B02",
+   "zh": "清風橋",
+   "px": [
+    930,
+    840
+   ],
+   "over": "W04",
+   "kind": "unknown",
+   "confidence": "approx"
+  },
+  {
+   "id": "B03",
+   "zh": "永樂橋",
+   "px": [
+    1490,
+    960
+   ],
+   "over": "W05",
+   "kind": "unknown",
+   "confidence": "approx"
+  },
+  {
+   "id": "B04",
+   "zh": "福安橋",
+   "px": [
+    1690,
+    950
+   ],
+   "over": "W05",
+   "kind": "unknown",
+   "confidence": "approx"
+  },
+  {
+   "id": "B05",
+   "zh": "壽安橋",
+   "px": [
+    1960,
+    960
+   ],
+   "over": "W05",
+   "kind": "unknown",
+   "confidence": "approx"
+  },
+  {
+   "id": "B06",
+   "zh": "普照橋",
+   "px": [
+    900,
+    1340
+   ],
+   "over": "W01",
+   "kind": "unknown",
+   "confidence": "approx"
+  },
+  {
+   "id": "B07",
+   "zh": "望雲橋",
+   "px": [
+    1240,
+    1350
+   ],
+   "over": "W01",
+   "kind": "unknown",
+   "confidence": "approx"
+  },
+  {
+   "id": "B08",
+   "zh": "錢家橋",
+   "px": [
+    1250,
+    1650
+   ],
+   "over": "W06",
+   "kind": "unknown",
+   "confidence": "approx"
+  },
+  {
+   "id": "B09",
+   "zh": "七星橋",
+   "px": [
+    1260,
+    1790
+   ],
+   "over": "W06",
+   "kind": "unknown",
+   "confidence": "approx"
+  },
+  {
+   "id": "B10",
+   "zh": "恩樂橋",
+   "px": [
+    1250,
+    1950
+   ],
+   "over": "W06",
+   "kind": "unknown",
+   "confidence": "approx"
+  },
+  {
+   "id": "B11",
+   "zh": "望仙橋",
+   "px": [
+    1960,
+    1720
+   ],
+   "over": "W07",
+   "kind": "unknown",
+   "confidence": "approx"
+  },
+  {
+   "id": "B12",
+   "zh": "永福橋",
+   "px": [
+    2240,
+    1700
+   ],
+   "over": "W07",
+   "kind": "unknown",
+   "confidence": "approx"
+  },
+  {
+   "id": "B13",
+   "zh": "長生橋",
+   "px": [
+    2450,
+    1680
+   ],
+   "over": "W07",
+   "kind": "unknown",
+   "confidence": "approx"
+  },
+  {
+   "id": "B14",
+   "zh": "迎仙橋",
+   "px": [
+    1860,
+    1900
+   ],
+   "over": "W03",
+   "kind": "unknown",
+   "confidence": "approx"
+  },
+  {
+   "id": "B15",
+   "zh": "登雲橋",
+   "px": [
+    1880,
+    2050
+   ],
+   "over": "W03",
+   "kind": "unknown",
+   "confidence": "approx"
+  },
+  {
+   "id": "B16",
+   "zh": "居士橋",
+   "px": [
+    1060,
+    560
+   ],
+   "over": "W02",
+   "kind": "unknown",
+   "confidence": "approx"
+  },
+  {
+   "id": "B17",
+   "zh": "通津橋",
+   "px": [
+    1060,
+    680
+   ],
+   "over": "W02",
+   "kind": "unknown",
+   "confidence": "approx"
+  },
+  {
+   "id": "B18",
+   "zh": "永安橋",
+   "px": [
+    1050,
+    1110
+   ],
+   "over": "W02",
+   "kind": "unknown",
+   "confidence": "approx"
+  }
+ ],
+ "sites": [
+  {
+   "id": "S01",
+   "role": "yamen",
+   "zh": "松江府",
+   "px": [
+    1300,
+    1190
+   ],
+   "faces": "south",
+   "confidence": "approx",
+   "note": "управа префектуры; подпись «府江松» у правой рамки фрагмента"
+  },
+  {
+   "id": "S02",
+   "role": "yamen",
+   "zh": "華亭縣",
+   "px": [
+    1070,
+    1200
+   ],
+   "faces": "south",
+   "confidence": "approx"
+  },
+  {
+   "id": "S03",
+   "role": "yamen",
+   "zh": "婁縣署",
+   "px": [
+    1700,
+    700
+   ],
+   "faces": "south",
+   "confidence": "approx",
+   "note": "управа уезда 婁 (с 1656)"
+  },
+  {
+   "id": "S04",
+   "role": "garrison",
+   "zh": "城守營",
+   "px": [
+    1190,
+    420
+   ],
+   "faces": "south",
+   "confidence": "approx"
+  },
+  {
+   "id": "S05",
+   "role": "garrison",
+   "zh": "左營署",
+   "px": [
+    1130,
+    310
+   ],
+   "faces": "south",
+   "confidence": "approx"
+  },
+  {
+   "id": "S06",
+   "role": "garrison",
+   "zh": "中營署",
+   "px": [
+    2140,
+    1200
+   ],
+   "faces": "south",
+   "confidence": "approx"
+  },
+  {
+   "id": "S07",
+   "role": "garrison",
+   "zh": "馬營",
+   "px": [
+    2100,
+    620
+   ],
+   "faces": "south",
+   "confidence": "approx"
+  },
+  {
+   "id": "S08",
+   "role": "granary",
+   "zh": "華常平倉",
+   "px": [
+    1960,
+    750
+   ],
+   "faces": "south",
+   "confidence": "approx"
+  },
+  {
+   "id": "S09",
+   "role": "granary",
+   "zh": "婁常平倉",
+   "px": [
+    1880,
+    760
+   ],
+   "faces": "south",
+   "confidence": "approx"
+  },
+  {
+   "id": "S10",
+   "role": "granary",
+   "zh": "北倉",
+   "px": [
+    910,
+    1050
+   ],
+   "faces": "south",
+   "confidence": "approx"
+  },
+  {
+   "id": "S11",
+   "role": "school",
+   "zh": "試院",
+   "px": [
+    1960,
+    1180
+   ],
+   "faces": "south",
+   "confidence": "approx",
+   "note": "экзаменационный двор"
+  },
+  {
+   "id": "S12",
+   "role": "academy",
+   "zh": "嵩高書院",
+   "px": [
+    2530,
+    1200
+   ],
+   "faces": "south",
+   "confidence": "approx"
+  },
+  {
+   "id": "S13",
+   "role": "school",
+   "zh": "雲間義學",
+   "px": [
+    2310,
+    1200
+   ],
+   "faces": "south",
+   "confidence": "approx"
+  },
+  {
+   "id": "S14",
+   "role": "school",
+   "zh": "縣學",
+   "px": [
+    1100,
+    1830
+   ],
+   "faces": "south",
+   "confidence": "approx",
+   "note": "рядом 文廟"
+  },
+  {
+   "id": "S15",
+   "role": "school",
+   "zh": "府學",
+   "px": [
+    1510,
+    2050
+   ],
+   "faces": "south",
+   "confidence": "approx",
+   "note": "рядом 文廟 (1690, 2100), 名宦祠, 鄉賢祠, 文昌祠"
+  },
+  {
+   "id": "S16",
+   "role": "city_god",
+   "zh": "府城隍廟",
+   "px": [
+    1720,
+    1450
+   ],
+   "faces": "south",
+   "confidence": "approx"
+  },
+  {
+   "id": "S17",
+   "role": "temple_buddhist",
+   "zh": "普照寺",
+   "px": [
+    900,
+    1260
+   ],
+   "faces": "south",
+   "confidence": "approx"
+  },
+  {
+   "id": "S18",
+   "role": "temple_buddhist",
+   "zh": "南禪寺",
+   "px": [
+    1760,
+    2050
+   ],
+   "faces": "south",
+   "confidence": "approx"
+  },
+  {
+   "id": "S19",
+   "role": "temple_other",
+   "zh": "關帝廟",
+   "px": [
+    1750,
+    2100
+   ],
+   "faces": "south",
+   "confidence": "approx"
+  },
+  {
+   "id": "S20",
+   "role": "drill_ground",
+   "zh": "演武場",
+   "px": [
+    2480,
+    1910
+   ],
+   "faces": "south",
+   "confidence": "approx",
+   "note": "城守營演武場"
+  },
+  {
+   "id": "S21",
+   "role": "sub_office",
+   "zh": "提督轅門",
+   "px": [
+    1280,
+    1980
+   ],
+   "faces": "south",
+   "confidence": "approx"
+  },
+  {
+   "id": "S22",
+   "role": "temple_daoist",
+   "zh": "西湖道院",
+   "px": [
+    760,
+    1850
+   ],
+   "faces": "south",
+   "confidence": "approx"
+  }
+ ],
+ "terrain": [],
+ "wards_markets": [
+  {
+   "zh": "□市",
+   "kind": "市",
+   "px": [
+    1850,
+    1640
+   ],
+   "note": "подпись 穀市? у моста"
+  },
+  {
+   "zh": "婁界",
+   "kind": "other",
+   "px": [
+    2200,
+    1790
+   ],
+   "note": "граница уездов на листе, пунктир к стене"
+  }
+ ],
+ "outside_walls": [
+  {
+   "role": "other",
+   "zh": "通波塘",
+   "side": "north"
+  },
+  {
+   "role": "other",
+   "zh": "采花涇",
+   "side": "northwest"
+  },
+  {
+   "role": "other",
+   "zh": "北俞塘",
+   "side": "northeast"
+  },
+  {
+   "role": "other",
+   "zh": "通□龍潭",
+   "side": "west"
+  }
+ ],
+ "changes_by_year": [
+  {
+   "year": 1656,
+   "what": "выделен уезд 婁縣: ему отданы западные (谷陽) и южные (集仙) ворота и участок стены от СЗ угла на юг и восток; в городе три управы (府, 華亭, 婁)",
+   "source": "卷二 с. 1"
+  }
+ ],
+ "vs_game_template": [
+  "город префектуры: окружность 9 ли 173 бу ≈ 5,5 км, ров 10 丈 ≈ 32 м",
+  "почти круглая стена; у всех четырёх ворот водяные ворота и 月城",
+  "три управы и несколько лагерей гарнизона (城守營, 中營, 左營, 馬營)",
+  "два училища (府學, 縣學) на юге, а не к западу от управы",
+  "с 1656 стена и город поделены между 華亭 и 婁"
+ ],
+ "open_questions": [
+  "подписи западных и восточных ворот не прочитаны",
+  "граница 婁界 на листе показана пунктиром только в юго-восточной части"
+ ]
+}
